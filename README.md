@@ -1,65 +1,28 @@
-# isaaczidany
+# Isaac Zidany
 
-```bash
-isaac@cachyos ~ $ whoami
-isaac zidany alencar da silva
-tecnólogo em ADS · freelancer em suporte & desenvolvimento · teresina-pi
+Desenvolvedor full stack júnior em Teresina, PI. Faço apps do banco de dados ao deploy, com **React e TypeScript** na interface e **Go e SQL** por trás. Vim do suporte técnico, então escrevo pensando em quem usa e em quem vai dar manutenção.
 
-isaac@cachyos ~ $ cat ~/.sobre
-```
+**Aberto a vagas** de desenvolvedor web, analista de sistemas ou suporte.
 
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Go](https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+**[Portfólio](https://isaaczidany.github.io/portfolio/)** · [LinkedIn](https://www.linkedin.com/in/isaac-zidany) · contato.isaaczidany@gmail.com
 
----
+<sub>Junior full stack developer from Brazil, open to work. The portfolio has an English version.</sub>
 
-## ~/sobre
+## Projetos
 
-Tecnólogo em Análise e Desenvolvimento de Sistemas, formado em 2025. Ex-estagiário de Help Desk e, desde janeiro de 2026, freelancer em suporte e desenvolvimento.
+- **[Notaí](https://isaaczidany.github.io/portfolio/#projetos)**: recibos de venda em PDF para pequenos comércios, com várias empresas por usuário e convite por código. Dá para testar a demo no portfólio.<br><sub>React · TypeScript · Supabase · PWA · Cloudflare</sub>
+- **[NØ·FIN](https://github.com/isaaczidany/nofin)**: controle financeiro offline, com os dados cifrados no próprio aparelho.<br><sub>JavaScript · PWA · Android · AES-GCM</sub>
+- **[monsgeek-linux](https://github.com/isaaczidany/monsgeek-linux)**: configurador para Linux de teclados que só tinham driver de Windows. Extraí o protocolo do driver oficial e reescrevi em Rust, com testes byte a byte contra o original.<br><sub>Rust · ratatui · HID</sub>
 
-Gosto de Linux, de terminal e de montar o ambiente até ficar do meu jeito: CachyOS, Hyprland em Lua, Kitty, Fish e Fastfetch. Prefiro interfaces simples e funcionais, com estética de TUI, e acredito que ferramentas bem feitas valem o esforço de entender como funcionam por dentro.
+## Stack
 
-## ~/stack
+**Em projetos:** React · TypeScript · JavaScript · Go · Rust · Node.js · PostgreSQL · Supabase · Git · GitHub Actions · Cloudflare · Linux<br>
+**Estudando:** Python · SQL Server · Redis · Docker
 
-```yaml
-linguagens:   TypeScript · JavaScript · Go · Python · Rust · SQL
-frontend:     React · Vite
-dados:        PostgreSQL · SQL Server · Redis · Supabase
-infra:        Docker · Git · GitHub · Cloudflare
-sistemas:     Linux (CachyOS/Arch)
-```
+Uso IA no dia a dia de desenvolvimento, com revisão e testes de tudo que vai para produção.
 
-## ~/ia
+## Experiência
 
-Uso IA como ferramenta de trabalho no dia a dia de desenvolvimento. Usei IA ao longo do desenvolvimento do **Notaí**, do planejamento à implementação, e aplico essa experiência em projetos de automação e em prototipação de ferramentas.
-
-## ~/projetos
-
-| projeto | o que é | stack |
-| --- | --- | --- |
-| `monsgeek-linux` | Configurador Linux para teclado MonsGeek, recriado a partir do driver oficial do Windows | Rust |
-| `notaí` | App de recibos de venda com geração de PDF e deploy contínuo | React · Vite · TS · Supabase |
-| `nofin` | Controle financeiro em estilo TUI: grupos, categorias, ganhos e gastos, comparação mensal | Web · estética TUI |
-
-## ~/contato
-
-```bash
-isaac@cachyos ~ $ ./contato.sh
-  github     → github.com/isaaczidany
-  email      → contato.isaaczidany@gmail.com
-  linkedin   → linkedin.com/in/isaac-zidany
-```
-
----
-
-```bash
-isaac@cachyos ~ $ echo "obrigado por passar por aqui" _
-```
+- **Desenvolvedor e suporte**, freelancer · jan 2026 – hoje
+- **Estagiário de Help Desk**, Softcom Tecnologia · ago – dez 2025
+- **Tecnólogo em Análise e Desenvolvimento de Sistemas**, Unopar · 2025
