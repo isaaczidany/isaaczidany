@@ -1,29 +1,44 @@
-# Isaac Zidany
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img alt="Isaac Zidany, desenvolvedor React e TypeScript" src="assets/banner-dark.svg" width="100%">
+</picture>
 
-Desenvolvedor full stack júnior em Teresina, PI. Faço apps do banco de dados ao deploy, com **React e TypeScript** na interface e **Go e SQL** por trás. Vim do suporte técnico, então escrevo pensando em quem usa e em quem vai dar manutenção.
+Desenvolvedor júnior de **React e TypeScript** em Teresina, PI. Faço apps do banco de dados ao deploy. Vim do suporte técnico, então escrevo pensando em quem usa e em quem vai dar manutenção.
 
-**Aberto a vagas** de desenvolvedor web, analista de sistemas ou suporte.
+**Aberto a vagas de desenvolvedor**
 
-**[Portfólio](https://isaaczidany.github.io/portfolio/)** · [LinkedIn](https://www.linkedin.com/in/isaac-zidany) · contato.isaaczidany@gmail.com
+[Portfólio](https://isaaczidany.github.io/portfolio/) · [Currículo (PDF)](https://isaaczidany.github.io/portfolio/curriculo-isaac-zidany.pdf) · [LinkedIn](https://www.linkedin.com/in/isaac-zidany) · contato.isaaczidany@gmail.com
 
-<sub>Junior full stack developer from Brazil, open to work. The portfolio has an English version.</sub>
+<sub>Junior React and TypeScript developer from Brazil, open to work. The portfolio has an English version.</sub>
 
-## Projetos
+### 01 · Projetos
 
-- **[Notaí](https://isaaczidany.github.io/portfolio/#projetos)**: recibos de venda em PDF para pequenos comércios, com várias empresas por usuário e convite por código. Dá para testar a demo no portfólio.<br><sub>React · TypeScript · Supabase · PWA · Cloudflare</sub>
-- **[Faxina](https://faxina-24d.pages.dev)**: otimizador do Windows 11, montador de ISO e gravador de pendrive. São 51 ajustes com risco e forma de desfazer, ISO enxuta a partir da original da Microsoft e gravação conferida no final. Versão 0.7, em testes.<br><sub>Rust · GPUI · wimlib · Cloudflare Pages · Supabase</sub>
-- **[NØ·FIN](https://nofin.pages.dev)**: controle financeiro offline, com os dados cifrados no próprio aparelho.<br><sub>JavaScript · PWA · Android · AES-GCM</sub>
-- **[monsgeek-linux](https://github.com/isaaczidany/monsgeek-linux)**: configurador para Linux de teclados que só tinham driver de Windows. Extraí o protocolo do driver oficial e reescrevi em Rust, com testes byte a byte contra o original.<br><sub>Rust · ratatui · HID</sub>
+| Projeto | O que é | Stack |
+| --- | --- | --- |
+| [Notaí](https://isaaczidany.github.io/portfolio/#projetos) | Recibos de venda em PDF para pequenos comércios, com várias empresas por usuário. Demo no portfólio. | React · TypeScript · Supabase · PWA |
+| [Faxina](https://faxina-24d.pages.dev) | Otimizador do Windows 11, montador de ISO e gravador de pendrive. 51 ajustes com risco e como desfazer. Versão 0.7, em testes. | Rust · GPUI · wimlib |
+| [NØ·FIN](https://nofin.pages.dev) | Controle financeiro offline para Android, com os dados cifrados no aparelho. | JavaScript · Android · AES-256-GCM |
+| [monsgeek-linux](https://github.com/isaaczidany/monsgeek-linux) | Configurador para Linux de teclados que só tinham driver de Windows, com o protocolo testado byte a byte. | Rust · ratatui · HID |
 
-## Stack
+### 02 · Stacks
 
-**Em projetos:** React · TypeScript · JavaScript · Go · Rust · Node.js · PostgreSQL · Supabase · Git · GitHub Actions · Cloudflare · Linux<br>
-**Estudando:** Python · SQL Server · Redis · Docker
+```text
+$ ls stacks/
+front-end/        React · TypeScript · JavaScript · Vite · PWA
+dados/back-end/   PostgreSQL · Supabase · SQL · Rust
+infra/            Git · GitHub Actions · Cloudflare · Linux
+estudando/        Go · Node.js · Python · SQL Server · Redis · Docker
+```
 
 Uso IA no dia a dia de desenvolvimento, com revisão e testes de tudo que vai para produção.
 
-## Experiência
+### 03 · Experiência
 
-- **Desenvolvedor e suporte**, freelancer · jan 2026 – hoje
-- **Estagiário de Help Desk**, Softcom Tecnologia · ago – dez 2025
+- **Desenvolvedor e suporte**, freelancer · jan – jun 2026 · aplicações web e suporte técnico para 2 a 4 clientes
+- **Estagiário de Help Desk**, Softcom Tecnologia · ago – dez 2025 · 10 a 15 atendimentos por dia
 - **Tecnólogo em Análise e Desenvolvimento de Sistemas**, Unopar · 2025
+
+### 04 · Contato
+
+contato.isaaczidany@gmail.com · [LinkedIn](https://www.linkedin.com/in/isaac-zidany)
