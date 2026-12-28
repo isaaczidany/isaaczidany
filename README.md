@@ -12,7 +12,7 @@ Desenvolvedor full stack júnior em Teresina, PI. Faço apps do banco de dados a
 
 - **[Notaí](https://isaaczidany.github.io/portfolio/#projetos)**: recibos de venda em PDF para pequenos comércios, com várias empresas por usuário e convite por código. Dá para testar a demo no portfólio.<br><sub>React · TypeScript · Supabase · PWA · Cloudflare</sub>
 - **[Faxina](https://faxina-24d.pages.dev)**: otimizador do Windows 11, montador de ISO e gravador de pendrive. São 51 ajustes com risco e forma de desfazer, ISO enxuta a partir da original da Microsoft e gravação conferida no final. Versão 0.7, em testes.<br><sub>Rust · GPUI · wimlib · Cloudflare Pages · Supabase</sub>
-- **[NØ·FIN](https://github.com/isaaczidany/nofin)**: controle financeiro offline, com os dados cifrados no próprio aparelho.<br><sub>JavaScript · PWA · Android · AES-GCM</sub>
+- **[NØ·FIN](https://nofin.pages.dev)**: controle financeiro offline, com os dados cifrados no próprio aparelho.<br><sub>JavaScript · PWA · Android · AES-GCM</sub>
 - **[monsgeek-linux](https://github.com/isaaczidany/monsgeek-linux)**: configurador para Linux de teclados que só tinham driver de Windows. Extraí o protocolo do driver oficial e reescrevi em Rust, com testes byte a byte contra o original.<br><sub>Rust · ratatui · HID</sub>
 
 ## Stack
