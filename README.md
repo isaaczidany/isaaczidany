@@ -19,6 +19,7 @@ Desenvolvedor júnior de **React e TypeScript** em Teresina, PI. Faço apps do b
 | [Notaí](https://isaaczidany.github.io/portfolio/#projetos) | Recibos de venda em PDF para pequenos comércios, com várias empresas por usuário. Demo no portfólio. | React · TypeScript · Supabase · PWA |
 | [Faxina](https://faxina-24d.pages.dev) | Otimizador do Windows 11, montador de ISO e gravador de pendrive. 51 ajustes com risco e como desfazer. Versão 0.7, em testes. | Rust · GPUI · wimlib |
 | [NØ·FIN](https://nofin.pages.dev) | Controle financeiro offline para Android, com os dados cifrados no aparelho. | JavaScript · Android · AES-256-GCM |
+| [Escaninho](https://escaninho.pages.dev) | Scanner de documentos para Android: detecta as bordas, endireita a folha e gera PDF, sem internet. | Kotlin · Android |
 | [monsgeek-linux](https://github.com/isaaczidany/monsgeek-linux) | Configurador para Linux de teclados que só tinham driver de Windows, com o protocolo testado byte a byte. | Rust · ratatui · HID |
 
 ### 02 · Stacks
@@ -27,6 +28,7 @@ Desenvolvedor júnior de **React e TypeScript** em Teresina, PI. Faço apps do b
 $ ls stacks/
 front-end/        React · TypeScript · JavaScript · Vite · PWA
 dados/back-end/   PostgreSQL · Supabase · SQL · Rust
+mobile/           Kotlin · Android
 infra/            Git · GitHub Actions · Cloudflare · Linux
 estudando/        Go · Node.js · Python · SQL Server · Redis · Docker
 ```
